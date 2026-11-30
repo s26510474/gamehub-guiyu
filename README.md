@@ -50,9 +50,9 @@ http://localhost:5173
 
 #### 方法 1：GitHub 自動部署
 
-1. 點擊下方按鈕：
+1. 點擊下方按鈕建立 GitHub 倉庫：
 
-[![Deploy to Vercel](https://vercel.com/button)](https://vercel.com/new/git-import?repository-url=https://github.com/vercel/awesome-static-generator-example&team-id=&owner=guiyu&repo=gamehub&reset-git-config=true)
+[![Deploy to Vercel](https://vercel.com/button)](https://vercel.com/new/git-import?repository-url=https://github.com/guiyu/gamehub-guiyu&team-id=&owner=guiyu&repo=gamehub-guiyu&reset-git-config=true)
 
 2. 連結你的 GitHub 帳號
 3. 匯入此倉庫
